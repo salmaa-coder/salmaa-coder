@@ -1,13 +1,13 @@
 <div align="center">
 
-# Hi, I'm Salma 👋
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:312E81,100:0F766E&height=190&section=header&text=Salma%20%7C%20CS%20Student&fontSize=38&fontColor=F8FAFC&animation=fadeIn&fontAlignY=38&desc=Aspiring%20Software%20Developer%20%7C%20Learning%20by%20Building&descSize=16&descAlignY=62" width="100%" alt="Salma | CS Student — Aspiring Software Developer" />
 
-**Computer Science Student • Aspiring Software Developer**
+### Hi, I'm Salma 👋
 
-_I enjoy turning ideas into practical projects, learning continuously, and building strong foundations in software development._
+I enjoy turning ideas into practical projects, learning continuously, and building strong foundations in software development.
 
-[![GitHub followers](https://img.shields.io/github/followers/salmaa-coder?style=for-the-badge&logo=github&color=58a6ff&labelColor=0d1117)](https://github.com/salmaa-coder)
-[![Profile views](https://komarev.com/ghpvc/?username=salmaa-coder&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)](https://github.com/salmaa-coder)
+[![GitHub followers](https://img.shields.io/github/followers/salmaa-coder?style=for-the-badge&logo=github&color=2dd4bf&labelColor=0f172a)](https://github.com/salmaa-coder)
+[![Profile views](https://komarev.com/ghpvc/?username=salmaa-coder&style=for-the-badge&color=a78bfa&label=PROFILE+VIEWS&labelColor=0f172a)](https://github.com/salmaa-coder)
 
 </div>
 
@@ -48,10 +48,18 @@ _I enjoy turning ideas into practical projects, learning continuously, and build
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=salmaa-coder&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmaa-coder&layout=compact&theme=github_dark&hide_border=true" alt="Most used languages" />
+<table>
+  <tr>
+    <td>
+      <img height="180" src="https://github-readme-stats.vercel.app/api?username=salmaa-coder&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=0f172a&title_color=7dd3fc&text_color=cbd5e1&icon_color=a78bfa" alt="GitHub statistics" />
+    </td>
+    <td>
+      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=salmaa-coder&layout=compact&langs_count=6&hide_border=true&bg_color=0f172a&title_color=7dd3fc&text_color=cbd5e1" alt="Most used languages" />
+    </td>
+  </tr>
+</table>
 
-<img src="https://streak-stats.demolab.com?user=salmaa-coder&theme=github-dark-blue&hide_border=true" alt="GitHub contribution streak" />
+<img width="80%" src="https://streak-stats.demolab.com?user=salmaa-coder&hide_border=true&background=0f172a&ring=7dd3fc&fire=a78bfa&currStreakLabel=7dd3fc&sideLabels=cbd5e1&dates=94a3b8&border=334155" alt="GitHub contribution streak" />
 
 </div>
 
